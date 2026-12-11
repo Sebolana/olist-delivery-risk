@@ -42,6 +42,30 @@ This project investigates whether historical order, payment, product, seller, an
 
 The objective is to develop a predictive classification pipeline that estimates delivery delay risk using information available at the payment approval stage.
 
+
+## Project Visualisations
+
+### Pipeline Architecture
+
+![Pipeline Architecture](docs/images/pipeline_architecture.png)
+
+### Model Performance
+
+![ROC-AUC Comparison](docs/images/roc_auc_comparison.png)
+
+### Probability Calibration
+
+![Brier Score Calibration](docs/images/brier_calibration.png)
+
+### Operational Threshold Drift
+
+![Alert Rate Drift](docs/images/alert_rate_drift.png)
+
+### Geographical Segment Diagnostics
+
+![Route Segment Diagnostics](docs/images/route_segment_diagnostics.png)
+
+
 ### Project Objectives
 
 - Develop a reproducible end-to-end machine learning pipeline.
@@ -78,13 +102,13 @@ The binary target variable is `is_late`.
 
 An order is classified as late when:
 
-\[
-is\_late =
+$$
+\text{is\_late} =
 \begin{cases}
-1 & \text{if delivered date > estimated delivery date}\\
+1 & \text{if delivered date > estimated delivery date} \\
 0 & \text{otherwise}
 \end{cases}
-\]
+$$
 
 The modelling population includes delivered orders with complete approval, delivery, and estimated delivery timestamps.
 
