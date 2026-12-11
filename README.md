@@ -103,9 +103,9 @@ The binary target variable is `is_late`.
 An order is classified as late when:
 
 $$
-\text{is\_late} =
+\mathrm{is\_late} =
 \begin{cases}
-1 & \text{if delivered date} > \text{estimated delivery date} \\
+1 & \text{delivered date} > \text{estimated delivery date} \\
 0 & \text{otherwise}
 \end{cases}
 $$
