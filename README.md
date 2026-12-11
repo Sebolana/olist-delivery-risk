@@ -105,7 +105,7 @@ An order is classified as late when:
 $$
 \text{is\_late} =
 \begin{cases}
-1 & \text{if delivered date > estimated delivery date} \\
+1 & \text{if delivered date} > \text{estimated delivery date} \\
 0 & \text{otherwise}
 \end{cases}
 $$
